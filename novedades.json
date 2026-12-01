@@ -420,6 +420,41 @@
    "carpeta": "pendientes",
    "t": "Instalar Pulso 1.9.8 en el servidor",
    "nuevo": "Instalar Pulso 1.9.9 en el servidor (sikdorak.pulsoresto.cl)"
+  },
+  {
+   "id": "2026-12-01-01",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-01T00:20:00-03:00",
+   "txt": "Prueba de un día real completo (simulado): 09:30 llega mercadería con factura y boleta → Bodega; 10:30 cocina y bar piden reposición desde el celular; el gerente despacha; cocina recibe (faltaron 200 g de verduras → merma automática); 11:30 cocina produce salsa; almuerzo 12 mesas (2 tocando las pantallas reales: garzón celular → cocina tablet → caja con Mercado Pago y folio de boleta); merma de cerdo; reposición de la tarde; cena 15 mesas; anulaciones; cierre y conteo. Resultado: 27 mesas, $1.318.240 en ventas + $107.510 propinas; stock de las 3 bodegas cuadra con mi propia cuenta, caja cuadra por medio de pago, reportes coinciden, «Qué pedir» arma la compra de mañana. 19/19 verificaciones."
+  },
+  {
+   "id": "2026-12-01-02",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-01T00:25:00-03:00",
+   "txt": "Hallazgo de la prueba: a las 00:02 el panel mostraba «Ventas de hoy $0» porque el día se cortaba a medianoche; una cena que pasa las 12 quedaba partida en dos días y el cierre de las 00:30 salía casi vacío. Corregido en Pulso 1.10.0: la jornada se corta a las 05:00 (cierre, ventas de hoy, Ventas y caja, Reportes). Lección para el gerente: ponerle mínimo también a las preparaciones (salsas) en la bodega Cocina."
+  },
+  {
+   "id": "2026-12-01-03",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión",
+   "valor": "Pulso 1.10.0"
+  },
+  {
+   "id": "2026-12-01-04",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Paquete",
+   "valor": "pulso_v1.10.0.zip"
+  },
+  {
+   "id": "2026-12-01-05",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Instalar Pulso 1.9.9 en el servidor",
+   "nuevo": "Instalar Pulso 1.10.0 en el servidor (sikdorak.pulsoresto.cl)"
   }
  ]
 }
