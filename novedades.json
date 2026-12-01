@@ -455,6 +455,34 @@
    "carpeta": "pendientes",
    "t": "Instalar Pulso 1.9.9 en el servidor",
    "nuevo": "Instalar Pulso 1.10.0 en el servidor (sikdorak.pulsoresto.cl)"
+  },
+  {
+   "id": "2026-12-01-06",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-01T01:10:00-03:00",
+   "txt": "Decisión: en Sikdorak hay un encargado de bodega que entrega a cocina, y los platos mal hechos se los come el cocinero y se vuelven a cocinar (no es merma ni vuelve al stock). Pulso 1.11.0: (1) bodega en dos pasos: cocina «Pedir a bodega» → encargado «Entregar» y el stock pasa al tiro (se eliminó «recibir»); (2) «Se botó o se rehízo»: Un plato (se elige el plato y descuenta su receta, sin cobrar ni calcular gramos) o Un insumo (venció, se echó a perder, se cayó); (3) «Retiro de emergencia» pasa a «Saqué de bodega»; (4) pestaña «Pedidos de cocina». Probado: 61 + 40 pruebas, día real 19/19, pantallas sin errores."
+  },
+  {
+   "id": "2026-12-01-07",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión",
+   "valor": "Pulso 1.11.0"
+  },
+  {
+   "id": "2026-12-01-08",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Paquete",
+   "valor": "pulso_v1.11.0.zip"
+  },
+  {
+   "id": "2026-12-01-09",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Instalar Pulso 1.10.0 en el servidor",
+   "nuevo": "Instalar Pulso 1.11.0 en el servidor (sikdorak.pulsoresto.cl)"
   }
  ]
 }
