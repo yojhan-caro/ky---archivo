@@ -355,6 +355,43 @@
    "g": "Fin de mes, con dinero",
    "t": "Probar Pulso 1.9.7 a mano con la carta real de Sikdorak",
    "s": "bodegas: Bodega, Cocina, Bar · recetas de los platos más vendidos"
+  },
+  {
+   "id": "2026-11-30-01",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-11-30T23:10:00-03:00",
+   "txt": "Cobros con Mercado Pago: Sikdorak cobra con una máquina Point de Mercado Pago. La plata va directo a la cuenta de Mercado Pago del restaurante; Pulso solo registra el medio de pago (mi cuenta bloqueada no importa). Pulso 1.9.8 agrega «Mercado Pago» como medio de pago y el cierre de caja lo muestra aparte. Piloto: se cobra en la Point como siempre y en Pulso se elige «Mercado Pago». Después del piloto: integración automática (Pulso manda el monto a la Point o muestra un QR y la mesa se cierra sola cuando Mercado Pago confirma) con la API de Orders, usando la cuenta de Mercado Pago de Sikdorak."
+  },
+  {
+   "id": "2026-11-30-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión",
+   "valor": "Pulso 1.9.8"
+  },
+  {
+   "id": "2026-11-30-03",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Paquete",
+   "valor": "pulso_v1.9.8.zip"
+  },
+  {
+   "id": "2026-11-30-04",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Diciembre",
+   "t": "Integrar la máquina Point de Mercado Pago con Pulso",
+   "s": "después del piloto · API de Orders · cuenta MP de Sikdorak"
+  },
+  {
+   "id": "2026-11-30-05",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Fin de mes, con dinero",
+   "t": "Instalar Pulso 1.9.8 en el servidor (sikdorak.pulsoresto.cl)",
+   "s": "scp + ssh + instalar-servidor.sh"
   }
  ]
 }
