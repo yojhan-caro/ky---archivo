@@ -505,6 +505,73 @@
    "carpeta": "produccion",
    "ts": "2026-12-01T22:36:00-03:00",
    "txt": "Factura del dominio recibida: NIC N° 1430611, exenta, $9.990 total (27-11-2026). Primer gasto respaldado de KY SpA."
+  },
+  {
+   "id": "2026-12-02-01",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-02T01:30:00-03:00",
+   "txt": "Revisión para producción (Pulso 1.12.0). Seguridad: sin inyección SQL, nombres maliciosos no se ejecutan en ninguna pantalla, cookies HttpOnly+SameSite. Hora punta: 12 garzones + 2 cocineros + 3 cajas a la vez, 351 llamadas, 10 ms de media, cuentas y stock cuadran al peso. Respaldo → borrar → restaurar: todo vuelve igual. Arreglado: tope de intentos de PIN por local + IPs de confianza; PIN de 6 números."
+  },
+  {
+   "id": "2026-12-02-02",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-02T01:35:00-03:00",
+   "txt": "Comparación con la competencia (Fudo desde $25.500+IVA, Toteat desde $39.900+IVA+0,7%). Pulso ya tiene: mesas, comandas, KDS, recetas con descuento de stock, bodegas, compras, costo por plato, caja con propina y pagos divididos, cierre, reportes, boleta electrónica vía OpenFactura (falta activar la API key). Falta para competir de igual a igual: integración con apps de delivery, carta QR, terminal de pago conectado (MP Point), modo sin internet."
+  },
+  {
+   "id": "2026-12-02-03",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión",
+   "valor": "Pulso 1.12.0"
+  },
+  {
+   "id": "2026-12-02-04",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Paquete",
+   "valor": "pulso_v1.12.0.zip"
+  },
+  {
+   "id": "2026-12-02-05",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Instalar Pulso 1.11.0 en el servidor",
+   "nuevo": "Instalar Pulso 1.12.0 en el servidor (sikdorak.pulsoresto.cl)"
+  },
+  {
+   "id": "2026-12-02-06",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del piloto",
+   "t": "Configurar respaldo fuera del servidor (Vultr Backups o rclone a Google Drive)",
+   "s": "Hoy el respaldo diario queda en el mismo servidor"
+  },
+  {
+   "id": "2026-12-02-07",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después del piloto",
+   "t": "Pulso: carta QR para clientes",
+   "s": "Toteat y Fudo la incluyen"
+  },
+  {
+   "id": "2026-12-02-08",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después del piloto",
+   "t": "Pulso: recibir pedidos de PedidosYa / Uber Eats / Rappi",
+   "s": "Principal brecha frente a Toteat y Fudo"
+  },
+  {
+   "id": "2026-12-02-09",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después del piloto",
+   "t": "Pulso: activar boleta electrónica con OpenFactura (API key del local)",
+   "s": "El modo ya existe; hoy Sikdorak emite con la máquina"
   }
  ]
 }
