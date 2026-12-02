@@ -483,6 +483,28 @@
    "carpeta": "pendientes",
    "t": "Instalar Pulso 1.10.0 en el servidor",
    "nuevo": "Instalar Pulso 1.11.0 en el servidor (sikdorak.pulsoresto.cl)"
+  },
+  {
+   "id": "2026-12-01-10",
+   "tipo": "nota",
+   "carpeta": "empresa",
+   "ts": "2026-12-01T22:35:00-03:00",
+   "txt": "Primera factura oficial recibida por KY SpA: Factura no afecta o exenta electrónica N° 1430611 de NIC Chile (Corporación Educacional y Servicios Profesionales, RUT 60.910.000-1), emitida el 27-11-2026. Detalle: dominio pulsoresto.cl (pago 21861543), 1 año. Monto exento $9.990 · Total $9.990 (no lleva IVA). Pagada al contado con Webpay. A nombre de KY SpA, RUT 78.563.057-2. Guardar el PDF en Producción → Documentos (tipo Factura)."
+  },
+  {
+   "id": "2026-12-01-11",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Fin de mes, con dinero",
+   "t": "Subir la factura NIC N° 1430611 a Producción → Documentos",
+   "s": "PDF 03255250-dte-1430611.pdf · tipo Factura"
+  },
+  {
+   "id": "2026-12-01-12",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-01T22:36:00-03:00",
+   "txt": "Factura del dominio recibida: NIC N° 1430611, exenta, $9.990 total (27-11-2026). Primer gasto respaldado de KY SpA."
   }
  ]
 }
