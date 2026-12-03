@@ -572,6 +572,50 @@
    "g": "Después del piloto",
    "t": "Pulso: activar boleta electrónica con OpenFactura (API key del local)",
    "s": "El modo ya existe; hoy Sikdorak emite con la máquina"
+  },
+  {
+   "id": "2026-12-03-01",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión",
+   "valor": "Pulso 1.12.1"
+  },
+  {
+   "id": "2026-12-03-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Paquete",
+   "valor": "pulso_v1.12.1.zip"
+  },
+  {
+   "id": "2026-12-03-03",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-03T01:25:00-03:00",
+   "txt": "Video de Pulso listo: versión 6 (3:39, sin voz). Una noche completa en un local genérico, sin marcas de clientes: garzón, cocina, ticketeras, cobro, dueño en casa, inventario y cierre. La voz generada sonó artificial; si se quiere voz, hacerla en ElevenLabs. Ojo: la frase «Todo incluido, sin módulos extra» choca con el plan Salón (sin inventario)."
+  },
+  {
+   "id": "2026-12-03-04",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-03T01:26:00-03:00",
+   "txt": "1.12.1: al pedir a bodega, Pulso sugiere cantidades que se pueden pesar (800 g, no 792,9 g) y muestra el consumo legible (1,29 kg/día)."
+  },
+  {
+   "id": "2026-12-03-05",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del piloto",
+   "t": "Subir Pulso 1.12.1 al servidor con 20 mesas (pasos en el documento del proyecto)",
+   "s": "Desde el notebook: scp + ssh + instalar-servidor.sh"
+  },
+  {
+   "id": "2026-12-03-06",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después del piloto",
+   "t": "Video corto vertical (30–45 s) para Instagram y TikTok",
+   "s": "Momentos clave del video largo"
   }
  ]
 }
