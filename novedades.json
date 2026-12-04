@@ -738,6 +738,27 @@
    "g": "Antes del piloto",
    "t": "Pedir la carta de Sikdorak al gerente",
    "s": "foto o PDF; Claude la deja lista para cargar"
+  },
+  {
+   "id": "2026-12-04-18",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T01:50:00-03:00",
+   "txt": "PowerShell en simple: hay dos lugares. «PS C:\\…>» = estás en tu notebook. Después de «ssh root@64.176.30.160» la línea dice «root@pulso-1:~#» = estás dentro del servidor (donde viven todos los restaurantes). Para salir: «exit». PowerShell es la puerta trasera del edificio, solo para mantención; los clientes y tú usan la puerta principal: el navegador."
+  },
+  {
+   "id": "2026-12-04-19",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T01:51:00-03:00",
+   "txt": "Mantención de los restaurantes. Desde el navegador (sin PowerShell): carta, precios, garzones, impresoras, ventas; cada local en su dirección (sikdorak.pulsoresto.cl). PowerShell solo para 3 cosas: (1) cliente nuevo → «pulso-nuevo-cliente nombre nombre.pulsoresto.cl kyesepea@gmail.com \"Local\" 20»; (2) versión nueva de Pulso → scp del zip + «pulso-actualizar /root/pulso_vX.zip» (con respaldo automático antes, fuera de horario de servicio); (3) si algo falla → entrar y pegarle a Claude lo que pida."
+  },
+  {
+   "id": "2026-12-04-20",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T01:52:00-03:00",
+   "txt": "Lo que funciona solo: respaldo de todos los locales cada noche a las 04:00, renovación del candado HTTPS, actualizaciones de seguridad y bloqueo de quien intente entrar a la fuerza. Mantención real: revisar cada mes el saldo de Vultr (~US$12/mes); actualizar cuando salga versión nueva; si al entrar dice «System restart required», escribir «reboot» (fuera de horario de servicio)."
   }
  ]
 }
