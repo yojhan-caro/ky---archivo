@@ -616,6 +616,128 @@
    "g": "Después del piloto",
    "t": "Video corto vertical (30–45 s) para Instagram y TikTok",
    "s": "Momentos clave del video largo"
+  },
+  {
+   "id": "2026-12-04-01",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T00:15:00-03:00",
+   "txt": "Resumen del 03-12-2026 en simple: ¡amoblamos el local! Llevamos la caja con Pulso desde el notebook al servidor (scp = mandar un paquete por la puerta con llave), entramos al local (ssh = abrir la puerta con la llave SSH) y un instalador armó todo solo: la vitrina (Nginx, que muestra las páginas), la cocina (PHP, el motor de Pulso), la bodega de datos (MariaDB), el candado de la puerta (HTTPS), el guardia (firewall y fail2ban) y una copia diaria de todo a las 04:00. El primer «local» del edificio es el demo: demo.pulsoresto.cl."
+  },
+  {
+   "id": "2026-12-04-02",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T00:16:00-03:00",
+   "txt": "Cómo se organizan los clientes: Pulso es UNO solo, en UN servidor. Cada restaurante recibe su propia dirección dentro de pulsoresto.cl (demo.pulsoresto.cl, sikdorak.pulsoresto.cl, el que venga). No hay que comprar un dominio por cliente: el comodín * de Cloudflare acepta cualquier nombre. Cada local tiene su propia base de datos, separada: nadie ve los datos de otro. «Sikdorak» es solo el nombre del local dentro de su cuenta; la marca que se ve es Pulso."
+  },
+  {
+   "id": "2026-12-04-03",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-04T00:17:00-03:00",
+   "txt": "Qué se puede cambiar después de subirlo: (1) Lo de cada local se hace desde el panel de admin, sin código: carta, precios, categorías, mesas, equipo, bodegas, recetas, impresoras. (2) El diseño y las funciones los cambia Claude en el código: sale una versión nueva y se sube con scp + «pulso-actualizar». Se actualizan todos los locales a la vez, con respaldo automático antes. Probar primero en demo, nunca en horario de servicio."
+  },
+  {
+   "id": "2026-12-04-04",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-04T00:05:00-03:00",
+   "txt": "Instalación en el servidor (03-12-2026), paso a paso. 1) En PowerShell del notebook: «cd C:\\xampp\\htdocs\\_subir» y «scp pulso_v1.12.1.zip root@64.176.30.160:/root/» (la primera vez pregunta si confías en el servidor; si la ventana no deja escribir «yes», usar «scp -o StrictHostKeyChecking=accept-new …»). 2) «ssh root@64.176.30.160» → aparece root@pulso-1:~# = estás dentro. 3) «apt-get update && apt-get install -y unzip && unzip -o pulso_v1.12.1.zip && bash pulso/deploy/instalar-servidor.sh demo demo.pulsoresto.cl kyesepea@gmail.com \"Local Demo\" 20». Tardó ~15 min."
+  },
+  {
+   "id": "2026-12-04-05",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-04T00:10:00-03:00",
+   "txt": "Resultado: Pulso 1.12.1 instalado en «pulso_demo» (33 tablas). HTTPS de Let's Encrypt para demo.pulsoresto.cl, se renueva solo (vence 04-03-2027). SSH solo con llave (contraseña desactivada), firewall + fail2ban, swap, respaldo diario 04:00 de todos los clientes, comandos pulso-*. El PIN de admin queda en el servidor en /root/pulso-credenciales/demo.txt (no se anota aquí: este archivo es público)."
+  },
+  {
+   "id": "2026-12-04-06",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-04T00:12:00-03:00",
+   "txt": "Avisos que salen al entrar y qué significan: «New release 26.04 available» → NO actualizar, Pulso usa 24.04 (soporte por años). «System restart required / Pending kernel upgrade» → reiniciar con «reboot» cuando no haya servicio. Al pegar varias líneas, PowerShell advierte que se ejecutarán comandos: es una protección normal."
+  },
+  {
+   "id": "2026-12-04-07",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-04T00:18:00-03:00",
+   "txt": "Comandos útiles en el servidor: «pulso-nuevo-cliente sikdorak sikdorak.pulsoresto.cl kyesepea@gmail.com \"Sikdorak\" 20» crea un cliente nuevo (2 min). «pulso-actualizar /root/pulso_vX.Y.Z.zip demo» actualiza solo el demo; sin el último dato, actualiza todos. «pulso-respaldo» hace un respaldo a mano (los automáticos quedan en /var/backups/pulso, 14 días)."
+  },
+  {
+   "id": "2026-12-04-08",
+   "tipo": "ficha",
+   "carpeta": "produccion",
+   "campo": "Pulso en el servidor",
+   "valor": "1.12.1 · demo.pulsoresto.cl"
+  },
+  {
+   "id": "2026-12-04-09",
+   "tipo": "ficha",
+   "carpeta": "produccion",
+   "campo": "HTTPS",
+   "valor": "Let's Encrypt · renovación automática"
+  },
+  {
+   "id": "2026-12-04-10",
+   "tipo": "ficha",
+   "carpeta": "produccion",
+   "campo": "Respaldos",
+   "valor": "Diario 04:00 (14 días) + Vultr Automatic Backups"
+  },
+  {
+   "id": "2026-12-04-11",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.12.1 al servidor con 20 mesas (pasos en el documento del proyecto)"
+  },
+  {
+   "id": "2026-12-04-12",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Instalar Pulso 1.12.0 en el servidor",
+   "nuevo": "Crear la cuenta de Sikdorak en el servidor (cuando acepte)",
+   "s": "pulso-nuevo-cliente sikdorak … 20 · luego cargar su carta real"
+  },
+  {
+   "id": "2026-12-04-13",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Instalar el servidor y Sikdorak",
+   "nuevo": "Instalar el servidor (demo.pulsoresto.cl)",
+   "s": "hecho el 03-12-2026"
+  },
+  {
+   "id": "2026-12-04-14",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Instalar el servidor (demo.pulsoresto.cl)"
+  },
+  {
+   "id": "2026-12-04-15",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del piloto",
+   "t": "Reiniciar el servidor (reboot) y entrar a demo.pulsoresto.cl",
+   "s": "cambiar el PIN de admin en Equipo"
+  },
+  {
+   "id": "2026-12-04-16",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del piloto",
+   "t": "Cargar una carta de ejemplo en el demo",
+   "s": "para mostrarlo a otros restaurantes"
+  },
+  {
+   "id": "2026-12-04-17",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del piloto",
+   "t": "Pedir la carta de Sikdorak al gerente",
+   "s": "foto o PDF; Claude la deja lista para cargar"
   }
  ]
 }
