@@ -759,6 +759,34 @@
    "carpeta": "guia",
    "ts": "2026-12-04T01:52:00-03:00",
    "txt": "Lo que funciona solo: respaldo de todos los locales cada noche a las 04:00, renovación del candado HTTPS, actualizaciones de seguridad y bloqueo de quien intente entrar a la fuerza. Mantención real: revisar cada mes el saldo de Vultr (~US$12/mes); actualizar cuando salga versión nueva; si al entrar dice «System restart required», escribir «reboot» (fuera de horario de servicio)."
+  },
+  {
+   "id": "2026-12-05-01",
+   "tipo": "nota",
+   "carpeta": "pulso",
+   "ts": "2026-12-05T17:15:00-03:00",
+   "txt": "Carta de Sikdorak lista para cargar (desde la carta de Instagram): 14 categorías y 92 productos. Pollo y tofu frito separados por salsa; bebidas separadas por sabor (Coco Palm, Soju, Frutiade, Soda pop, tés). Cocina: platos y agregados. Salón (los prepara el garzón): bebestibles, gaseosas, alcohol y postres. 11 marcados como Agotado; el admin los activa en Menú con un toque."
+  },
+  {
+   "id": "2026-12-05-02",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-05T17:16:00-03:00",
+   "txt": "Cargar la carta: archivos en C:\\xampp\\htdocs\\_subir\\sikdorak (carta.json y cargar_carta.py). Se suben con scp y en el servidor se corre «python3 cargar_carta.py https://sikdorak.pulsoresto.cl» (pide el PIN de admin). Usa las mismas pantallas de Pulso, no toca la base a mano, y no se ejecuta si el local ya tiene carta."
+  },
+  {
+   "id": "2026-12-05-03",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Pedir la carta de Sikdorak al gerente",
+   "nuevo": "Carta de Sikdorak lista (92 productos)",
+   "s": "desde Instagram; falta solo cargarla al crear la cuenta"
+  },
+  {
+   "id": "2026-12-05-04",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Carta de Sikdorak lista (92 productos)"
   }
  ]
 }
