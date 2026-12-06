@@ -835,6 +835,50 @@
    "carpeta": "pendientes",
    "g": "Lunes antes de abrir",
    "t": "Instalar agente de impresión en el PC del gerente (modo Las dos) y probar ticket"
+  },
+  {
+   "id": "2026-12-06-08",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-06T18:55:00-03:00",
+   "txt": "Decisión: Pulso pasa a autoservicio (como Fudo). Cualquiera entra a pulsoresto.cl, se registra, prueba gratis y se suscribe. Piezas: (1) página con 'Probar gratis', (2) creación automática de la cuenta con certificado comodín *.pulsoresto.cl, (3) asistente de primer uso, (4) suscripción con cobro automático, (5) términos, privacidad y boleta automática. Orden: piloto Sikdorak primero, después se construye."
+  },
+  {
+   "id": "2026-12-06-09",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-06T18:55:00-03:00",
+   "txt": "Decisión: el cobro de suscripciones va con Flow (tiene planes, clientes, cargo automático a tarjeta, reintentos y API). Mercado Pago queda para después, con cuenta nueva a nombre de KY SpA; no depender de eso porque la cuenta personal está bloqueada."
+  },
+  {
+   "id": "2026-12-06-10",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del jueves",
+   "t": "Abrir cuenta de Flow como KY SpA (RUT empresa + cuenta bancaria de la empresa)",
+   "s": "las llaves de la API las pones tú en el servidor, nunca en el chat"
+  },
+  {
+   "id": "2026-12-06-11",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del jueves",
+   "t": "Crear cuenta de pruebas en sandbox.flow.cl",
+   "s": "para construir el cobro sin dinero real"
+  },
+  {
+   "id": "2026-12-06-12",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después",
+   "t": "Intentar cuenta de Mercado Pago a nombre de KY SpA"
+  },
+  {
+   "id": "2026-12-06-13",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del jueves",
+   "t": "Definir precio mensual, planes y días de prueba de Pulso"
   }
  ]
 }
