@@ -787,6 +787,54 @@
    "tipo": "hecha",
    "carpeta": "pendientes",
    "t": "Carta de Sikdorak lista (92 productos)"
+  },
+  {
+   "id": "2026-12-06-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-06T18:20:00-03:00",
+   "txt": "Cuenta de Sikdorak creada en el servidor: sikdorak.pulsoresto.cl (20 mesas). Comando: pulso-nuevo-cliente sikdorak sikdorak.pulsoresto.cl kyesepea@gmail.com \"Sikdorak\" 20. El PIN del admin queda solo en /root/pulso-credenciales/sikdorak.txt del servidor (nunca en este archivo)."
+  },
+  {
+   "id": "2026-12-06-02",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-06T18:20:00-03:00",
+   "txt": "Carta cargada con cargar_carta.py (sube carta.json usando la API, no toca la base de datos a mano): 14 categorías, 92 productos, 11 agotados. Cocina: pollo, tofu, mandu, ramyeon, sopas, planchas, típicos, bunsik, platillos, agregados. Salón (los hace el garzón): bebestibles, gaseosas, alcohol, postres."
+  },
+  {
+   "id": "2026-12-06-03",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-06T18:20:00-03:00",
+   "txt": "En simple: el gerente tiene su propio usuario Administrador (lo creo yo en Equipo) y él mismo crea a sus garzones y cocina en Equipo → Agregar persona → Asignar clave. Yo me quedo con mi PIN aparte para dar soporte. Garzones y cocina entran con nombre + clave; admin, dueño y caja con PIN de 6 números."
+  },
+  {
+   "id": "2026-12-06-04",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-06T18:20:00-03:00",
+   "txt": "Lunes 07-12, primer piloto: garzones en su celular, cocina en celular, ticketera (la misma de las pruebas) por USB al PC Windows del gerente con el agente en modo \"Las dos\". La tablet Android no imprime Pulso. Si la ticketera hoy está en la tablet, se pasa al PC."
+  },
+  {
+   "id": "2026-12-06-05",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Crear la cuenta de Sikdorak"
+  },
+  {
+   "id": "2026-12-06-06",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del lunes",
+   "t": "Crear usuario Administrador del gerente y enviarle link + PIN por privado"
+  },
+  {
+   "id": "2026-12-06-07",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Lunes antes de abrir",
+   "t": "Instalar agente de impresión en el PC del gerente (modo Las dos) y probar ticket"
   }
  ]
 }
