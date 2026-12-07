@@ -879,6 +879,34 @@
    "carpeta": "pendientes",
    "g": "Antes del jueves",
    "t": "Definir precio mensual, planes y días de prueba de Pulso"
+  },
+  {
+   "id": "2026-12-07-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-07T13:00:00-03:00",
+   "txt": "Instalación en Sikdorak (lunes 07-12): ticketera conectada al PC del gerente con el agente en modo «Las dos». Costó al principio, pero quedó: salen los 2 tickets (cocina y salón). Uso real desde el martes 08-12 (el lunes había mucha gente)."
+  },
+  {
+   "id": "2026-12-07-02",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-07T13:00:00-03:00",
+   "txt": "Errores vistos en la instalación: (1) al enviar, la mesa se ponía amarilla al tiro y «Empezar» no cambiaba nada; (2) una comanda con pollo + bebida aparecía 2 veces en el historial de cocina, como si el garzón hubiera mandado 2 comandas. Corregido en Pulso 1.13.0."
+  },
+  {
+   "id": "2026-12-07-03",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.13.0",
+   "valor": "Mesa azul «Enviada a cocina» → amarilla «En preparación» (al tocar Empezar) → verde «Lista». Historial de cocina sin bebidas ni postres. Un cobro = una fila en el Resumen. Botón «Mi turno» para el garzón (lo que envió a cocina y lo que preparó en el salón). Migración 14."
+  },
+  {
+   "id": "2026-12-07-04",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Antes del martes",
+   "t": "Subir Pulso 1.13.0 a Sikdorak y demo con pulso-actualizar"
   }
  ]
 }
