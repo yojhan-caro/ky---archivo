@@ -907,6 +907,27 @@
    "carpeta": "pendientes",
    "g": "Antes del martes",
    "t": "Subir Pulso 1.13.0 a Sikdorak y demo con pulso-actualizar"
+  },
+  {
+   "id": "2026-12-07-05",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.13.0 a Sikdorak y demo"
+  },
+  {
+   "id": "2026-12-07-06",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-07T14:36:00-03:00",
+   "txt": "Pulso 1.13.0 subido a sikdorak y demo con pulso-actualizar. Respaldo previo OK en ambos y migración 14 aplicada."
+  },
+  {
+   "id": "2026-12-07-07",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Miércoles noche",
+   "t": "Actualizaciones de seguridad del servidor: apt update && apt upgrade -y y luego reboot",
+   "s": "en un horario sin servicio; NO hacer do-release-upgrade"
   }
  ]
 }
