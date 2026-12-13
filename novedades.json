@@ -998,6 +998,21 @@
    "carpeta": "pendientes",
    "g": "Después de la semana de uso",
    "t": "Subir Pulso 1.16.0 (ayuda en pantalla) cuando Sikdorak lleve unos días con la 1.15.0"
+  },
+  {
+   "id": "2026-12-13-08",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.16.0",
+   "nuevo": "Subir Pulso 1.16.0 hoy (reemplaza a la 1.15.0) para que Sikdorak lo use desde el lunes",
+   "g": "Hoy"
+  },
+  {
+   "id": "2026-12-13-09",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-13T19:00:00-03:00",
+   "txt": "Decisión: se sube directo la 1.16.0 (incluye lo pedido por el gerente, la prueba de servicio y la ayuda en pantalla), porque con la 1.13 el restaurante no alcanzó a usar Pulso cómodo. Guía del gerente actualizada a la 1.16 y enviada al correo."
   }
  ]
 }
