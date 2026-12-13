@@ -928,6 +928,27 @@
    "g": "Miércoles noche",
    "t": "Actualizaciones de seguridad del servidor: apt update && apt upgrade -y y luego reboot",
    "s": "en un horario sin servicio; NO hacer do-release-upgrade"
+  },
+  {
+   "id": "2026-12-12-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-12T21:55:00-03:00",
+   "txt": "Comentarios del gerente de Sikdorak tras el primer uso real: (1) para llevar obliga a abrir una mesa; (2) destacar más «mesa servida»; (3) no se puede restar un producto desde la carta; (4) el folio debería ser automático y correlativo; (5) en general, que todo sea más expedito."
+  },
+  {
+   "id": "2026-12-12-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.14.0",
+   "valor": "Botón «Para llevar» con un toque (Llevar 1, 2…, ticket PARA LLEVAR #N, no ocupa mesas). Botón − en la carta. «Ya serví» verde grande que vuelve a las mesas. Folio de boleta: Automático / Preguntar con sugerido / No usar, con próximo número configurable."
+  },
+  {
+   "id": "2026-12-12-03",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Ahora",
+   "t": "Subir Pulso 1.14.0 a Sikdorak y demo, y dejar el folio en «Automático» con el número correcto"
   }
  ]
 }
