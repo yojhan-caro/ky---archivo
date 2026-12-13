@@ -1041,6 +1041,21 @@
    "carpeta": "produccion",
    "ts": "2026-12-13T19:45:00-03:00",
    "txt": "Pulso 1.16.1 subido a sikdorak y demo (respaldo previo OK). Verificado en línea: letra Inter cargando en sikdorak.pulsoresto.cl. Lunes 14-12: primer día de uso real con esta versión."
+  },
+  {
+   "id": "2026-12-13-14",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.0",
+   "valor": "Para llevar a nombre del cliente: al tocar «Para llevar» se escribe el nombre (o «Sin nombre»). Aparece como «Llevar 2 · Camila» en garzones, cocina, admin y pre-cuenta, y en grande en la comanda impresa. Migración v15 (se aplica sola)."
+  },
+  {
+   "id": "2026-12-13-15",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.0",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.0.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
