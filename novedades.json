@@ -977,6 +977,27 @@
    "t": "Subir Pulso 1.14.0 a Sikdorak y demo",
    "nuevo": "Subir Pulso 1.14.0 a Sikdorak y demo — reemplazada por la 1.15.0",
    "carpeta": "pendientes"
+  },
+  {
+   "id": "2026-12-13-05",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.16.0",
+   "valor": "Ayuda en pantalla: botón «?» en Salón, Cocina y cada sección del admin. Una sugerencia de primera vez que se va con cualquier toque. «Pon en marcha tu local» en el Resumen (carta, equipo, ticketera, PIN, pedido de prueba). Barras que caben en celulares chicos."
+  },
+  {
+   "id": "2026-12-13-06",
+   "tipo": "nota",
+   "carpeta": "guia",
+   "ts": "2026-12-13T18:30:00-03:00",
+   "txt": "Regla de diseño de la ayuda: nunca interrumpe. Nada salta solo en pleno servicio; la ayuda está en el «?» para quien la busca, la sugerencia sale una sola vez y desaparece al primer toque, y la guía de puesta en marcha se oculta sola cuando el local está listo."
+  },
+  {
+   "id": "2026-12-13-07",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Después de la semana de uso",
+   "t": "Subir Pulso 1.16.0 (ayuda en pantalla) cuando Sikdorak lleve unos días con la 1.15.0"
   }
  ]
 }
