@@ -1028,6 +1028,19 @@
    "t": "Subir Pulso 1.16.0",
    "nuevo": "Subir Pulso 1.16.1 a Sikdorak y demo (corrige las mesas de más y trae la letra nueva)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-13-12",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.16.1"
+  },
+  {
+   "id": "2026-12-13-13",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-13T19:45:00-03:00",
+   "txt": "Pulso 1.16.1 subido a sikdorak y demo (respaldo previo OK). Verificado en línea: letra Inter cargando en sikdorak.pulsoresto.cl. Lunes 14-12: primer día de uso real con esta versión."
   }
  ]
 }
