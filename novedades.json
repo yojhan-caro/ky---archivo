@@ -1013,6 +1013,21 @@
    "carpeta": "produccion",
    "ts": "2026-12-13T19:00:00-03:00",
    "txt": "Decisión: se sube directo la 1.16.0 (incluye lo pedido por el gerente, la prueba de servicio y la ayuda en pantalla), porque con la 1.13 el restaurante no alcanzó a usar Pulso cómodo. Guía del gerente actualizada a la 1.16 y enviada al correo."
+  },
+  {
+   "id": "2026-12-13-10",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.16.1",
+   "valor": "Letra Inter en todo el sistema (más profesional, números de igual ancho). Corregido: «Para llevar» hacía dibujar cientos de mesas en la pantalla del garzón y el Resumen contaba una mesa de más."
+  },
+  {
+   "id": "2026-12-13-11",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.16.0",
+   "nuevo": "Subir Pulso 1.16.1 a Sikdorak y demo (corrige las mesas de más y trae la letra nueva)",
+   "g": "Hoy"
   }
  ]
 }
