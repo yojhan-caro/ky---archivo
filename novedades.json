@@ -949,6 +949,33 @@
    "carpeta": "pendientes",
    "g": "Ahora",
    "t": "Subir Pulso 1.14.0 a Sikdorak y demo, y dejar el folio en «Automático» con el número correcto"
+  },
+  {
+   "id": "2026-12-13-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-13T00:05:00-03:00",
+   "txt": "Prueba de servicio completa (simulada) con la carta real de Sikdorak: 2 garzones, cocina, caja y admin a la vez, 13 flujos (abrir, pedir con nota y alergia, para llevar, segunda ronda, agotado en pleno servicio, cocina, servir, pre-cuenta, propina, dividir, pago con dos medios, vuelto, mesa abierta por error, cambiar y unir mesas, Mi turno, cierre). Resultado final: cero errores."
+  },
+  {
+   "id": "2026-12-13-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.15.0",
+   "valor": "Agotados al instante (y se quitan solos del pedido sin enviar; el servidor no deja enviarlos). Abrir mesa con un toque. Con la mesa servida, «Cuenta» es el botón principal. Vuelto con botones de billetes. Cambiar/unir mesa sin números de llevar y sin doble confirmación. Aviso de impresora dentro de la página. Cocina: «Llevar N» también en Terminados hoy."
+  },
+  {
+   "id": "2026-12-13-03",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Ahora",
+   "t": "Subir Pulso 1.15.0 a Sikdorak y demo (reemplaza a la 1.14.0)"
+  },
+  {
+   "id": "2026-12-13-04",
+   "tipo": "editar",
+   "t": "Subir Pulso 1.14.0 a Sikdorak y demo",
+   "nuevo": "Subir Pulso 1.14.0 a Sikdorak y demo — reemplazada por la 1.15.0"
   }
  ]
 }
