@@ -1056,6 +1056,22 @@
    "t": "Subir Pulso 1.17.0",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.0.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-13-16",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.1",
+   "valor": "Para llevar se ve como «Para llevar de Camila» en todas las pantallas y en la comanda («PARA LLEVAR / DE CAMILA»). Sin nombre: «Para llevar 3». Nombres repetidos llevan su número. Reemplaza a la 1.17.0."
+  },
+  {
+   "id": "2026-12-13-17",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.0",
+   "nuevo": "Subir Pulso 1.17.1",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.1.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
