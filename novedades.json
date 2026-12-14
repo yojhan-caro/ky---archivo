@@ -1072,6 +1072,19 @@
    "nuevo": "Subir Pulso 1.17.1",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.1.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-14-01",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.1"
+  },
+  {
+   "id": "2026-12-14-02",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-14T02:35:00-03:00",
+   "txt": "Pulso 1.17.1 subido a sikdorak y demo (respaldo previo OK, migración v15 aplicada). Verificado en línea: sikdorak sirve 1.17.1 con «Para llevar de …»."
   }
  ]
 }
