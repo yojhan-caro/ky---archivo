@@ -1107,6 +1107,19 @@
    "t": "Subir Pulso 1.17.2",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.2.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-14-06",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.2"
+  },
+  {
+   "id": "2026-12-14-07",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-14T16:45:00-03:00",
+   "txt": "Pulso 1.17.2 en sikdorak y demo, verificado en línea (ojo para ver clave, aviso de cocina, errores escritos en la ventana de Asignar clave). Causa del problema del gerente: usuario de cocina con rol de PIN → 888888 rechazado por fácil, aviso se perdía y no se guardaba. Falta: el gerente corrige rol a Cocina y asigna clave en Equipo."
   }
  ]
 }
