@@ -1178,6 +1178,21 @@
    "carpeta": "produccion",
    "ts": "2026-12-15T14:40:00-03:00",
    "txt": "Diagnóstico impresión 15/12: comandas de 13:13–13:14 y 13:59 quedaron «vencidas» (el computador de caja/agente o la impresora no respondió 15 min); entre 13:20 y 13:46 imprimió bien. La mesa «perdida» sí se cobró. Varias mesas fueron liberadas sin cobrar con motivos sin sentido: revisar con el gerente. Idea: exigir motivo real y permiso de gerente para liberar sin cobrar."
+  },
+  {
+   "id": "2026-12-15-07",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.5",
+   "valor": "Ventas y caja → Imprimir en cada venta (copia de cuenta o comanda). Agente 2.2.4: el PC de caja no se suspende mientras el agente funciona (se autoactualiza). Aviso de impresión nombra las mesas que no salieron."
+  },
+  {
+   "id": "2026-12-15-08",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.5",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.5.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
