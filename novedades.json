@@ -1235,6 +1235,19 @@
    "t": "Subir Pulso 1.17.6",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.6.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-15-15",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.6"
+  },
+  {
+   "id": "2026-12-15-16",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T16:33:00-03:00",
+   "txt": "Pulso 1.17.6 en sikdorak y demo, verificado en línea (Historial de comandas en tabla ordenada)."
   }
  ]
 }
