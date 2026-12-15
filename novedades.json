@@ -1158,6 +1158,19 @@
    "nuevo": "Subir Pulso 1.17.4",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.4.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-15-04",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.4"
+  },
+  {
+   "id": "2026-12-15-05",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T14:30:00-03:00",
+   "txt": "Pulso 1.17.4 en sikdorak y demo, verificado en línea (botón «Reimprimir comanda» servido; incluye barra 1.17.3). Pendiente: diagnóstico del ticket que no salió (consulta a print_jobs/print_agentes)."
   }
  ]
 }
