@@ -1193,6 +1193,20 @@
    "t": "Subir Pulso 1.17.5",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.5.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-15-09",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.5 (final)",
+   "valor": "Historial de comandas en Impresoras: una fila por envío de mesa (cocina+garzones juntos), día/mesa/solo fallidas, estado por impresora, cobro o liberada sin cobrar, reimprimir todo o un ticket. Ventas y caja → Imprimir (copia de cuenta o comanda). Agente 2.2.4 evita suspensión del PC de caja. Reimpresiones marcadas con fecha y hora."
+  },
+  {
+   "id": "2026-12-15-10",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T15:45:00-03:00",
+   "txt": "Lección del 15/12: una mesa genera varios pedidos (uno por área) y un ticket por impresora; eso confundía al revisar. Para soporte: usar Impresoras → Historial de comandas (agrupa por envío) en vez de la tabla de tickets."
   }
  ]
 }
