@@ -1220,6 +1220,21 @@
    "carpeta": "produccion",
    "ts": "2026-12-15T15:58:00-03:00",
    "txt": "Pulso 1.17.5 en sikdorak y demo, verificado en línea (Historial de comandas, Imprimir en Ventas y caja). El agente 2.2.4 se autoactualiza en el PC de caja tras 3 min sin comandas."
+  },
+  {
+   "id": "2026-12-15-13",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.6",
+   "valor": "Historial de comandas como tabla ordenada (Hora · Mesa · Pedido · Impresión · Cuenta), columnas fijas y botones alineados; fichas en tablet/celular. Pedido por Yojhan tras verlo en producción."
+  },
+  {
+   "id": "2026-12-15-14",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.6",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.6.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
