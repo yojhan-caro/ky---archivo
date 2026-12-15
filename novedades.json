@@ -1135,6 +1135,29 @@
    "t": "Subir Pulso 1.17.3",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.3.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-15-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T14:07:00-03:00",
+   "txt": "Gerente: un pedido de mesa no salió impreso. Pregunta cómo dejar la impresora funcionando y cómo reimprimir esa mesa. Hasta ahora solo se podía desde Impresoras → Opciones avanzadas → historial."
+  },
+  {
+   "id": "2026-12-15-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.4",
+   "valor": "«Reimprimir comanda» en el panel de la mesa (garzón) y en Admin → Cocina; sale marcada REIMPRESIÓN. Incluye 1.17.3 (impresora de barra)."
+  },
+  {
+   "id": "2026-12-15-03",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.3",
+   "nuevo": "Subir Pulso 1.17.4",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.4.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
