@@ -1171,6 +1171,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-15T14:30:00-03:00",
    "txt": "Pulso 1.17.4 en sikdorak y demo, verificado en línea (botón «Reimprimir comanda» servido; incluye barra 1.17.3). Pendiente: diagnóstico del ticket que no salió (consulta a print_jobs/print_agentes)."
+  },
+  {
+   "id": "2026-12-15-06",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T14:40:00-03:00",
+   "txt": "Diagnóstico impresión 15/12: comandas de 13:13–13:14 y 13:59 quedaron «vencidas» (el computador de caja/agente o la impresora no respondió 15 min); entre 13:20 y 13:46 imprimió bien. La mesa «perdida» sí se cobró. Varias mesas fueron liberadas sin cobrar con motivos sin sentido: revisar con el gerente. Idea: exigir motivo real y permiso de gerente para liberar sin cobrar."
   }
  ]
 }
