@@ -1207,6 +1207,19 @@
    "carpeta": "produccion",
    "ts": "2026-12-15T15:45:00-03:00",
    "txt": "Lección del 15/12: una mesa genera varios pedidos (uno por área) y un ticket por impresora; eso confundía al revisar. Para soporte: usar Impresoras → Historial de comandas (agrupa por envío) en vez de la tabla de tickets."
+  },
+  {
+   "id": "2026-12-15-11",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.5"
+  },
+  {
+   "id": "2026-12-15-12",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-15T15:58:00-03:00",
+   "txt": "Pulso 1.17.5 en sikdorak y demo, verificado en línea (Historial de comandas, Imprimir en Ventas y caja). El agente 2.2.4 se autoactualiza en el PC de caja tras 3 min sin comandas."
   }
  ]
 }
