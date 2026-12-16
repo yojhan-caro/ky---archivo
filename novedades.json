@@ -1286,6 +1286,19 @@
    "nuevo": "Subir Pulso 1.18.0",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.18.0.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-16-06",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.18.0"
+  },
+  {
+   "id": "2026-12-16-07",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-16T18:56:00-03:00",
+   "txt": "Pulso 1.18.0 en sikdorak y demo, verificado en línea (Propinas, plato por plato, n.º de orden). Pendiente gerente: teléfono y mensaje al pie en Configuración; decidir si cocina queda en «No imprime»."
   }
  ]
 }
