@@ -1248,6 +1248,21 @@
    "carpeta": "produccion",
    "ts": "2026-12-15T16:33:00-03:00",
    "txt": "Pulso 1.17.6 en sikdorak y demo, verificado en línea (Historial de comandas en tabla ordenada)."
+  },
+  {
+   "id": "2026-12-16-01",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.17.7",
+   "valor": "Productos gratis ($0), pedido del gerente para el vaso de agua: se ven «Gratis», salen en la comanda, no van a la boleta; mesa con total $0 se cierra sin documento automáticamente."
+  },
+  {
+   "id": "2026-12-16-02",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.7",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.7.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
