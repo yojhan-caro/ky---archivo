@@ -1263,6 +1263,29 @@
    "t": "Subir Pulso 1.17.7",
    "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.17.7.zip sikdorak (y demo)",
    "g": "Hoy"
+  },
+  {
+   "id": "2026-12-16-03",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-16T16:10:00-03:00",
+   "txt": "Pedidos del gerente (audios y videos): propinas con ajustes y Excel/PDF; la cuenta no se imprime al cobrar; ver lo pedido y marcar plato por plato; que cocina no imprima si usa pantalla; impresoras nuevas y categorías en varias impresoras; numerar todo (orden) para cuadrar boleta + voucher + cuenta; cuenta como el ticket anterior."
+  },
+  {
+   "id": "2026-12-16-04",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.18.0",
+   "valor": "N.º de orden del día en comandas/pre-cuenta/cuenta (+ n.º de boleta); cuenta al cobrar con diseño completo; plato por plato en la mesa; qué sale en cada impresora con casillas (varias, todo, nada, impresoras nuevas); apartado Propinas (máquina/efectivo/ajustes, quincena, reparto, Excel y PDF). Migración v16. Incluye 1.17.7 (productos gratis)."
+  },
+  {
+   "id": "2026-12-16-05",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.17.7",
+   "nuevo": "Subir Pulso 1.18.0",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.18.0.zip sikdorak (y demo)",
+   "g": "Hoy"
   }
  ]
 }
