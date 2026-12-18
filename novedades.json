@@ -1363,6 +1363,20 @@
    "carpeta": "produccion",
    "ts": "2026-12-18T12:45:00-03:00",
    "txt": "Pulso 1.20.3 subida y verificada en línea en sikdorak y demo (versión, páginas y scripts nuevos). Respaldos previos en /var/backups/pulso del 18/12 12:43."
+  },
+  {
+   "id": "2026-12-18-10",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.23.0",
+   "valor": "En producción (sikdorak y demo) desde 18/12 ~17:00. Agrega: cambiar/quitar platos con aprobación de cocina (sonido propio, aceptar/rechazar), personas en todas las comandas, permisos por persona (botón «Persona nueva: limitar»), detalle de ventas por plato y precio, ficha de cada plato y categoría en Reportes. Migraciones v19 y v20."
+  },
+  {
+   "id": "2026-12-18-11",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-18T17:01:00-03:00",
+   "txt": "Pulso 1.23.0 subida y verificada en línea en sikdorak y demo (versión, páginas, scripts y endpoints nuevos)."
   }
  ]
 }
