@@ -1322,6 +1322,27 @@
    "g": "Hoy, después del servicio",
    "t": "Pulso tanda 2 del gerente",
    "s": "Íconos de cubiertos/bebestibles en cocina; nota para salón; personas por mesa y clientes del día"
+  },
+  {
+   "id": "2026-12-18-04",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.20.0",
+   "valor": "Incluye 1.19.0 + personas por mesa (al abrir y editable, clientes del día en panel y cierre), cubiertos/bebestibles marcados por el garzón y visibles en cocina, nota para salón aparte de la de cocina. Migraciones v17 y v18. Cubre los 10 puntos del gerente."
+  },
+  {
+   "id": "2026-12-18-05",
+   "tipo": "editar",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.19.0",
+   "nuevo": "Subir Pulso 1.20.0",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.20.0.zip sikdorak (y demo)"
+  },
+  {
+   "id": "2026-12-18-06",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Pulso tanda 2 del gerente"
   }
  ]
 }
