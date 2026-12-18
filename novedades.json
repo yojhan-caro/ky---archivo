@@ -1299,6 +1299,29 @@
    "carpeta": "produccion",
    "ts": "2026-12-16T18:56:00-03:00",
    "txt": "Pulso 1.18.0 en sikdorak y demo, verificado en línea (Propinas, plato por plato, n.º de orden). Pendiente gerente: teléfono y mensaje al pie en Configuración; decidir si cocina queda en «No imprime»."
+  },
+  {
+   "id": "2026-12-18-01",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.19.0",
+   "valor": "Cobrar sin esperar a cocina (pedido pagado sigue en pantalla con ✓PAGADO, sin reiniciar tiempo); Devolver a cocina en Terminados hoy (últimas 3 h, hora original); comandas sin n.º de orden ni títulos de categoría (solo por sector); cuentas con SUBTOTAL, propina sugerida y total con propina; n.º de cuenta grande abajo a la derecha; más espacio. Migración v17."
+  },
+  {
+   "id": "2026-12-18-02",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Hoy",
+   "t": "Subir Pulso 1.19.0",
+   "s": "ssh root@64.176.30.160 pulso-actualizar /root/pulso_v1.19.0.zip sikdorak (y demo)"
+  },
+  {
+   "id": "2026-12-18-03",
+   "tipo": "tarea",
+   "carpeta": "pendientes",
+   "g": "Hoy, después del servicio",
+   "t": "Pulso tanda 2 del gerente",
+   "s": "Íconos de cubiertos/bebestibles en cocina; nota para salón; personas por mesa y clientes del día"
   }
  ]
 }
