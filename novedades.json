@@ -1343,6 +1343,26 @@
    "tipo": "hecha",
    "carpeta": "pendientes",
    "t": "Pulso tanda 2 del gerente"
+  },
+  {
+   "id": "2026-12-18-07",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.20.3",
+   "valor": "En producción (sikdorak y demo) desde 18/12 12:43. Los 10 puntos del gerente + audios (n.º de boleta al pedir la cuenta, total final grande, sin n.º de orden a la vista), textos que se adaptan, colores con un solo significado (verde = listo, celeste = en la mesa), autoactualización de pantallas, boletas sin saltos, personas obligatorias, aviso fijo de pagado listo. Migraciones v17 y v18."
+  },
+  {
+   "id": "2026-12-18-08",
+   "tipo": "hecha",
+   "carpeta": "pendientes",
+   "t": "Subir Pulso 1.20.0"
+  },
+  {
+   "id": "2026-12-18-09",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-18T12:45:00-03:00",
+   "txt": "Pulso 1.20.3 subida y verificada en línea en sikdorak y demo (versión, páginas y scripts nuevos). Respaldos previos en /var/backups/pulso del 18/12 12:43."
   }
  ]
 }
