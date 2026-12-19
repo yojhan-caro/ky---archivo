@@ -1391,6 +1391,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-19T01:57:00-03:00",
    "txt": "Pulso 1.24.0 subida y verificada en línea en sikdorak y demo (versión, páginas y scripts nuevos)."
+  },
+  {
+   "id": "2026-12-19-03",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-19T09:48:00-03:00",
+   "txt": "Pulso 1.24.1 (márgenes interiores: ningún texto pegado al borde) subida con respaldo y verificada en sikdorak y demo."
   }
  ]
 }
