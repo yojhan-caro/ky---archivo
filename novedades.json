@@ -1377,6 +1377,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-18T17:01:00-03:00",
    "txt": "Pulso 1.23.0 subida y verificada en línea en sikdorak y demo (versión, páginas, scripts y endpoints nuevos)."
+  },
+  {
+   "id": "2026-12-19-01",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.24.0",
+   "valor": "Lista para subir (zip en _subir). Pedidos del gerente: nota al elegir el plato (13), botón «Enviar» (15), cuenta con «N°» en vez de «Boleta N°» (16). Pulido de diseño: textos largos en espacios chicos, para llevar sin teléfono en mesas y chips, desvanecido en filas deslizables, botones más grandes, hover solo con mouse, plurales. Sin migración nueva."
   }
  ]
 }
