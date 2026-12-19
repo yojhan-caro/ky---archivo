@@ -1404,7 +1404,7 @@
    "tipo": "ficha",
    "carpeta": "pulso",
    "campo": "Versión 1.25.0",
-   "valor": "Lista para subir (zip en _subir). Excel .xlsx de verdad en Propinas, Libro de ventas, Libro de compras, Platos vendidos y Movimientos de bodega (formato $, anchos, encabezado fijo, filtros, impresión). PDF de propinas y listas de bodega con estilo y fechas uniformes. Sin migración."
+   "valor": "En producción (sikdorak y demo) desde 19/12 18:38. Excel .xlsx de verdad en Propinas, Libro de ventas, Libro de compras, Platos vendidos y Movimientos de bodega (formato $, anchos, encabezado fijo, filtros, impresión). PDF de propinas y listas de bodega con estilo y fechas uniformes. Sin migración."
   }
  ]
 }
