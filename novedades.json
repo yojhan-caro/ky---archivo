@@ -1398,6 +1398,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-19T09:48:00-03:00",
    "txt": "Pulso 1.24.1 (márgenes interiores: ningún texto pegado al borde) subida con respaldo y verificada en sikdorak y demo."
+  },
+  {
+   "id": "2026-12-19-04",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.25.0",
+   "valor": "Lista para subir (zip en _subir). Excel .xlsx de verdad en Propinas, Libro de ventas, Libro de compras, Platos vendidos y Movimientos de bodega (formato $, anchos, encabezado fijo, filtros, impresión). PDF de propinas y listas de bodega con estilo y fechas uniformes. Sin migración."
   }
  ]
 }
