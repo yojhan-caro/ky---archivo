@@ -1405,6 +1405,13 @@
    "carpeta": "pulso",
    "campo": "Versión 1.25.0",
    "valor": "En producción (sikdorak y demo) desde 19/12 18:38. Excel .xlsx de verdad en Propinas, Libro de ventas, Libro de compras, Platos vendidos y Movimientos de bodega (formato $, anchos, encabezado fijo, filtros, impresión). PDF de propinas y listas de bodega con estilo y fechas uniformes. Sin migración."
+  },
+  {
+   "id": "2026-12-21-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-21T16:08:00-03:00",
+   "txt": "Pulso 1.25.1 en producción (sikdorak y demo): números de cuenta liberados se reutilizan (boletas sin saltos) y Desde/Hasta en Ventas y caja. Caso boleta 222: era un pedido para llevar del sábado que quedó abierto con su cuenta impresa; el gerente debe cobrarlo o liberarlo."
   }
  ]
 }
