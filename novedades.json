@@ -1419,6 +1419,13 @@
    "carpeta": "pulso",
    "campo": "Versión 1.26.0",
    "valor": "Lista para subir (zip en _subir). Pedidos programados: hora de entrega + minutos antes (configurable por el gerente y por pedido); cocina los ve en «Próximos encargos» y la comanda se abre e imprime sola a su hora. Migración 21. Pendiente aparte: diagnóstico de números repetidos (diag_folios)."
+  },
+  {
+   "id": "2026-12-25-02",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.27.0",
+   "valor": "Lista para subir (incluye 1.26.0). Libro de folios: n.º de boleta único por contador atómico, el impreso es el cobrado, ya no se reutilizan números; los que no terminan en boleta quedan «sin boleta» con motivo en Ventas y en el libro. Causa confirmada de los repetidos: reutilización de la v1.25.1. Migraciones 21 y 22."
   }
  ]
 }
