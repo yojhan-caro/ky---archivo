@@ -1426,6 +1426,13 @@
    "carpeta": "pulso",
    "campo": "Versión 1.27.0",
    "valor": "Lista para subir (incluye 1.26.0). Libro de folios: n.º de boleta único por contador atómico, el impreso es el cobrado, ya no se reutilizan números; los que no terminan en boleta quedan «sin boleta» con motivo en Ventas y en el libro. Causa confirmada de los repetidos: reutilización de la v1.25.1. Migraciones 21 y 22."
+  },
+  {
+   "id": "2026-12-25-03",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-25T14:35:00-03:00",
+   "txt": "Pulso 1.27.0 en producción (sikdorak y demo, respaldos OK, migraciones 21 y 22 aplicadas): libro de folios (boletas sin repetidos), pedidos programados, logo nuevo, cifras que se ajustan y login con apertura animada (rayo que dibuja el login y forma el logo). El contador de folios se inicia solo con la primera cuenta impresa."
   }
  ]
 }
