@@ -1412,6 +1412,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-21T16:08:00-03:00",
    "txt": "Pulso 1.25.1 en producción (sikdorak y demo): números de cuenta liberados se reutilizan (boletas sin saltos) y Desde/Hasta en Ventas y caja. Caso boleta 222: era un pedido para llevar del sábado que quedó abierto con su cuenta impresa; el gerente debe cobrarlo o liberarlo."
+  },
+  {
+   "id": "2026-12-25-01",
+   "tipo": "ficha",
+   "carpeta": "pulso",
+   "campo": "Versión 1.26.0",
+   "valor": "Lista para subir (zip en _subir). Pedidos programados: hora de entrega + minutos antes (configurable por el gerente y por pedido); cocina los ve en «Próximos encargos» y la comanda se abre e imprime sola a su hora. Migración 21. Pendiente aparte: diagnóstico de números repetidos (diag_folios)."
   }
  ]
 }
