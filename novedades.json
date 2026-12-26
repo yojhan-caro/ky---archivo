@@ -1433,6 +1433,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-25T14:35:00-03:00",
    "txt": "Pulso 1.27.0 en producción (sikdorak y demo, respaldos OK, migraciones 21 y 22 aplicadas): libro de folios (boletas sin repetidos), pedidos programados, logo nuevo, cifras que se ajustan y login con apertura animada (rayo que dibuja el login y forma el logo). El contador de folios se inicia solo con la primera cuenta impresa."
+  },
+  {
+   "id": "2026-12-25-04",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-25T22:00:00-03:00",
+   "txt": "Pulso 1.27.1 en producción (sikdorak y demo, respaldos OK, sin cambios de base): entrada al sistema con transición — tras el login se dibuja el logo y la cámara hace zoom al centro entrando por el pulso, que funciona como ventana al sistema."
   }
  ]
 }
