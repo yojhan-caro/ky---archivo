@@ -1440,6 +1440,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-25T22:00:00-03:00",
    "txt": "Pulso 1.27.1 en producción (sikdorak y demo, respaldos OK, sin cambios de base): entrada al sistema con transición — tras el login se dibuja el logo y la cámara hace zoom al centro entrando por el pulso, que funciona como ventana al sistema."
+  },
+  {
+   "id": "2026-12-25-05",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-25T22:40:00-03:00",
+   "txt": "Pulso 1.27.2 en producción (sikdorak y demo, respaldos OK, sin cambios de base): Admin y Caja con llave por pestaña — pestaña nueva o navegador reabierto piden PIN (el servidor no entrega datos sin él), 5 PIN errados cierran la sesión, bloqueo por inactividad configurable (30 min por defecto). Salón y cocina sin cambios."
   }
  ]
 }
