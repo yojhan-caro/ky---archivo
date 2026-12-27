@@ -1447,6 +1447,13 @@
    "carpeta": "produccion",
    "ts": "2026-12-25T22:40:00-03:00",
    "txt": "Pulso 1.27.2 en producción (sikdorak y demo, respaldos OK, sin cambios de base): Admin y Caja con llave por pestaña — pestaña nueva o navegador reabierto piden PIN (el servidor no entrega datos sin él), 5 PIN errados cierran la sesión, bloqueo por inactividad configurable (30 min por defecto). Salón y cocina sin cambios."
+  },
+  {
+   "id": "2026-12-27-01",
+   "tipo": "nota",
+   "carpeta": "produccion",
+   "ts": "2026-12-27T11:52:00-03:00",
+   "txt": "Pulso 1.28.0 en producción (sikdorak y demo, respaldos OK, migración 23 aplicada): encargos y reservas con fecha (Hoy / Mañana / Otro día, hasta 90 días) y elección de desde cuándo los ve cocina en «Próximos» (por defecto, ese mismo día). Incluye la landing nueva en el paquete."
   }
  ]
 }
